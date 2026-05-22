@@ -1,0 +1,46 @@
+@use 'variables';
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 16px;
+
+    button{
+       background-color: variables.$blue900;
+       color: white; 
+       width: 168px;
+       height: 59px;
+       padding: 16px 32px;
+       border-radius: 28px;
+       font-size: 18px ;
+       border: none; 
+    }
+}
+.hero-content{
+    padding: 64px 20px;
+    display: flex;
+    flex-direction: column;
+    gap : 48px;
+}
+.hero-txt{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    button{
+        background: variables.$gradient-pink;
+        color: white; 
+        width: 168px;
+        height: 59px;
+        padding: 16px 32px;
+        border-radius: 28px;
+        font-size: 18px ;
+        border: none; 
+    }
+}
+
+.hero-img-container img{
+    width: 100%;
+    height: auto;
+}

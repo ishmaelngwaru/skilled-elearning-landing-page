@@ -1,0 +1,254 @@
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/font/Plus_Jakarta_Sans/PlusJakartaSans-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+h1 {
+  font-size: clamp(2.18rem, 6vw, 3.5rem);
+  line-height: 1.2;
+  font-weight: 900;
+  color: #13183F;
+}
+
+p {
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  line-height: 1.5;
+  font-weight: 400;
+  color: #83869A;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 16px;
+}
+nav button {
+  background-color: #13183F;
+  color: white;
+  width: 168px;
+  height: 59px;
+  padding: 16px 32px;
+  border-radius: 28px;
+  font-size: 18px;
+  border: none;
+}
+
+.hero-content {
+  padding: 64px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.hero-txt {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.hero-txt button {
+  background: linear-gradient(90deg, #F02AA6, #FF6F48);
+  color: white;
+  width: 168px;
+  height: 59px;
+  padding: 16px 32px;
+  border-radius: 28px;
+  font-size: 18px;
+  border: none;
+}
+
+.hero-img-container img {
+  width: 100%;
+  height: auto;
+}
+
+main {
+  padding: 64px 20px 80px;
+  display: grid;
+  gap: 30px;
+}
+
+.invitation-card {
+  background: linear-gradient(90deg, #F02AA6, #FF6F48);
+  padding: 32px;
+  border-radius: 15px;
+}
+.invitation-card h2 {
+  color: white;
+  font-size: clamp(1.5rem, 6vw, 2rem);
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+main h3 {
+  color: #13183F;
+  text-transform: capitalize;
+  font-size: clamp(1.25rem, 6vw, 1.5rem);
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+main a {
+  text-decoration: none;
+  color: #F74780;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.card {
+  position: relative;
+}
+.card img {
+  position: absolute;
+  top: 0;
+  left: 32px;
+  z-index: 1;
+}
+
+.txt {
+  border-radius: 15px;
+  margin-top: 25px;
+  padding: 64px 32px 32px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  z-index: -1;
+  box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.16), 0 4px 5px 0 rgba(0, 0, 0, 0.11), 0 1px 10px 0 rgba(0, 0, 0, 0.1);
+}
+
+footer {
+  background-color: #13183F;
+  padding: 24px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+footer button {
+  background: linear-gradient(90deg, #4851FF, #F02AA6);
+  color: white;
+  width: 168px;
+  height: 59px;
+  padding: 16px 32px;
+  border-radius: 28px;
+  font-size: 18px;
+  border: none;
+}
+
+@media (min-width: 768px) {
+  nav {
+    padding: 24px 44px;
+  }
+  .hero-content {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 64px 44px 64px 44px;
+    align-items: center;
+  }
+  .hero-txt,
+  .hero-img-container {
+    flex: 1;
+  }
+  .hero-img-container {
+    overflow: hidden;
+    position: relative;
+  }
+  .hero-img-container img {
+    width: 100%;
+    max-width: 500px;
+    margin-left: auto;
+  }
+  main {
+    padding: 64px 44px 144px 44px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+  }
+  .txt {
+    flex: 1;
+  }
+  footer {
+    padding: 24px 44px;
+  }
+}
+@media (min-width: 1024px) {
+  .hero-content {
+    gap: 32px;
+  }
+  main {
+    padding: 64px 44px 144px 44px;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (min-width: 1300px) {
+  .hero-content {
+    padding: 64px 160px 144px 160px;
+  }
+  main {
+    padding: 64px 160px 144px 160px;
+  }
+  nav, footer {
+    padding: 24px 160px;
+  }
+}
+@media (min-width: 1600px) {
+  .hero-content {
+    padding: 64px 230px 144px 230px;
+  }
+  main {
+    padding: 64px 230px 144px 230px;
+  }
+  nav, footer {
+    padding: 24px 230px;
+  }
+}
+@media (min-width: 2000px) {
+  .hero-content {
+    padding: 64px 270px 144px 270px;
+  }
+  main {
+    padding: 64px 270px 144px 270px;
+  }
+  nav, footer {
+    padding: 24px 270px;
+  }
+}
+@media (min-width: 2300px) {
+  .hero-content {
+    padding: 64px 320px 144px 320px;
+  }
+  main {
+    padding: 64px 320px 144px 320px;
+  }
+  nav, footer {
+    padding: 24px 320px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
